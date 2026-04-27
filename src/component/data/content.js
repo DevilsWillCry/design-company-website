@@ -1,3 +1,5 @@
+
+
 export const carouselBrands = [
   "Folio & Co",
   "Aperture Lab",
@@ -31,23 +33,23 @@ export const studioStats = [
 export const menuItems = [
   {
     name: "HOME",
-    link: "http://localhost:5173/",
+    link: "/",
   },
   {
     name: "SERVICES",
-    link: "http://localhost:5173/services",
+    link: "/services",
   },
   {
     name: "STUDIO",
-    link: "http://localhost:5173/studio",
+    link: "/studio",
   },
   {
     name: "WORK",
-    link: "http://localhost:5173/work",
+    link: "/work",
   },
   {
     name: "CONTACT",
-    link: "http://localhost:5173/contact",
+    link: "/contact",
   },
 ];
 

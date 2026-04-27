@@ -1,5 +1,6 @@
 import { NavLink } from "react-router";
 import { menuItems } from "./data/content";
+import { Link } from "react-router";
 
 function NavItems({ onClick }) {
   return (
